@@ -1,0 +1,70 @@
+/* Fuente y colores naturales */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f8f2;
+  color: #2e4d2b;
+}
+
+header {
+  background-color: #4caf50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: url('images/garden-bg.jpg') no-repeat center center/cover;
+  color: rgb(33, 30, 30);
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #81c784;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+
+.about, .highlights {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.highlight {
+  margin: 20px 0;
+}
+
+footer {
+  background-color: #2e4d2b;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.Mission{
+
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+   
